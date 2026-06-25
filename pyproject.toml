@@ -1,0 +1,9 @@
+[project]
+name = "brokerflow-agent"
+version = "0.1.0"
+description = "Rule-based Playwright worker for BrokerFlow portal automation"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

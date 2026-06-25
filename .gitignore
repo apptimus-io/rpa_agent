@@ -1,0 +1,7 @@
+.venv/
+.agent-artifacts/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
